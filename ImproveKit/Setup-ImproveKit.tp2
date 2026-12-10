@@ -141,7 +141,7 @@ ADD_KIT
 SAY @018
 SAY @019
 SAY @020
-COPY ~ImproveKit\LUIPA.2da~ ~override\LUIPA.2da~      // high level ability
+COPY ~ImproveKit\LUIPR.2da~ ~override\LUIPR.2da~      // high level ability
 
 //****************************
 //   Bard Kit -  ˙«Ÿ ÷≥‚∫Ú
